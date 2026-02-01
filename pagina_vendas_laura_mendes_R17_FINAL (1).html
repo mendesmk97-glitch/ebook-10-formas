@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Formas Reais de Ganhar Dinheiro na Internet - Laura Mendes</title>
+    <meta name="description" content="Descubra 10 métodos reais e testados para ganhar dinheiro online. Sem promessas falsas, apenas caminhos possíveis.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Crimson+Pro:wght@600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ============================================
+           🎨 VARIÁVEIS - EDITE AQUI AS CORES E ESTILOS
+           ============================================ */
+        :root {
+            /* CORES PRINCIPAIS - Mude aqui para mudar todo o site */
+            --cor-primaria: #FF6B9D;        /* Rosa vibrante */
+            --cor-secundaria: #4ECDC4;      /* Azul turquesa */
+            --cor-destaque: #FFE66D;        /* Amarelo */
+            --cor-escura: #1a1a2e;          /* Quase preto */
+            --cor-clara: #f8f9fa;           /* Branco gelo */
+            --cor-sucesso: #06D6A0;         /* Verde */
+            
+            /* TIPOGRAFIA */
+            --fonte-titulo: 'Crimson Pro', serif;
+            --fonte-texto: 'Poppins', sans-serif;
+        }
+
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--fonte-texto);
+            line-height: 1.6;
+            color: var(--cor-escura);
+            overflow-x: hidden;
+        }
+
+        /* ============================================
+           🏠 HERO SECTION - Primeira tela
+           ============================================ */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        /* Efeito de formas geométricas flutuantes */
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            top: -200px;
+            right: -200px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            bottom: -100px;
+            left: -100px;
+            animation: float 8s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(10deg); }
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        /* Badge "NOVO" ou "LIMITADO" */
+        .badge {
+            display: inline-block;
+            background: var(--cor-destaque);
+            color: var(--cor-escura);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            animation: bounce 2s ease-in-out infinite;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero h1 {
+            font-family: var(--fonte-titulo);
+            font-size: 4rem;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .hero h1 .numero {
+            font-size: 6rem;
+            display: block;
+            color: var(--cor-destaque);
+            text-shadow: 4px 4px 15px rgba(0,0,0,0.4);
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: rgba(255,255,255,0.95);
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: slideUp 0.8s ease-out 0.2s both;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Botão CTA principal */
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: var(--cor-primaria);
+            padding: 1.3rem 3rem;
+            font-size: 1.3rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            animation: slideUp 0.8s ease-out 0.4s both;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .cta-button:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        /* Informação de preço no hero */
+        .preco-hero {
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.9);
+            animation: slideUp 0.8s ease-out 0.6s both;
+        }
+
+        /* ============================================
+           📊 SEÇÃO DE PROBLEMAS - Social Proof
+           ============================================ */
+        .problemas {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: var(--fonte-titulo);
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--cor-escura);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .problemas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .problema-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%);
+            padding: 2rem;
+            border-radius: 20px;
+            border-left: 5px solid var(--cor-primaria);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .problema-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .problema-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .problema-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--cor-escura);
+        }
+
+        .problema-card p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           ✅ SOLUÇÃO - O que o produto oferece
+           ============================================ */
+        .solucao {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--cor-secundaria) 0%, var(--cor-primaria) 100%);
+            color: white;
+        }
+
+        .solucao-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .solucao h2 {
+            font-family: var(--fonte-titulo);
+            font-size: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .beneficios-lista {
+            list-style: none;
+        }
+
+        .beneficios-lista li {
+            padding: 1rem 0;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .beneficios-lista li::before {
+            content: "✓";
+            font-size: 1.5rem;
+            color: var(--cor-destaque);
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .mockup-ebook {
+            background: rgba(255,255,255,0.1);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        .mockup-ebook img {
+            max-width: 100%;
+            height: auto;
+            filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3));
+        }
+
+        /* ============================================
+           📚 CONTEÚDO - O que tem dentro
+           ============================================ */
+        .conteudo {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .metodos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .metodo-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .metodo-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .metodo-numero {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            color: var(--cor-destaque);
+        }
+
+        .metodo-titulo {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* ============================================
+           💰 PREÇO - Oferta principal
+           ============================================ */
+        .preco-section {
+            padding: 5rem 2rem;
+            background: var(--cor-escura);
+            color: white;
+            text-align: center;
+        }
+
+        .preco-box {
+            background: rgba(255,255,255,0.05);
+            border: 2px solid rgba(255,255,255,0.1);
+            border-radius: 30px;
+            padding: 3rem;
+            max-width: 600px;
+            margin: 2rem auto;
+            backdrop-filter: blur(10px);
+        }
+
+        .preco-original {
+            font-size: 1.3rem;
+            text-decoration: line-through;
+            color: rgba(255,255,255,0.5);
+            margin-bottom: 0.5rem;
+        }
+
+        .preco-atual {
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--cor-destaque);
+            margin: 1rem 0;
+        }
+
+        .preco-parcelas {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 2rem;
+        }
+
+        .garantia {
+            background: var(--cor-sucesso);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+            font-weight: 600;
+        }
+
+        /* ============================================
+           👥 DEPOIMENTOS - Prova Social
+           ============================================ */
+        .depoimentos {
+            padding: 5rem 2rem;
+            background: var(--cor-clara);
+        }
+
+        .depoimentos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .depoimento-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .depoimento-estrelas {
+            color: var(--cor-destaque);
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .depoimento-texto {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .depoimento-autor {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .depoimento-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .depoimento-nome {
+            font-weight: 600;
+            color: var(--cor-escura);
+        }
+
+        /* ============================================
+           ❓ FAQ - Perguntas Frequentes
+           ============================================ */
+        .faq {
+            padding: 5rem 2rem;
+            background: white;
+        }
+
+        .faq-item {
+            background: var(--cor-clara);
+            margin-bottom: 1rem;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .faq-pergunta {
+            padding: 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .faq-pergunta:hover {
+            background: rgba(0,0,0,0.03);
+        }
+
+        .faq-resposta {
+            padding: 0 1.5rem 1.5rem;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           🎁 BÔNUS - Extras inclusos
+           ============================================ */
+        .bonus {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .bonus-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .bonus-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .bonus-valor {
+            color: var(--cor-destaque);
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-top: 1rem;
+        }
+
+        /* ============================================
+           🔥 CTA FINAL - Última chance
+           ============================================ */
+        .cta-final {
+            padding: 5rem 2rem;
+            background: var(--cor-escura);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-final h2 {
+            font-family: var(--fonte-titulo);
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-final .countdown {
+            font-size: 2rem;
+            color: var(--cor-destaque);
+            margin: 2rem 0;
+            font-weight: 700;
+        }
+
+        /* ============================================
+           📱 RESPONSIVO - Mobile
+           ============================================ */
+        @media (max-width: 968px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero h1 .numero {
+                font-size: 4rem;
+            }
+
+            .solucao-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .preco-atual {
+                font-size: 3rem;
+            }
+        }
+
+        /* ============================================
+           🎨 ELEMENTOS DECORATIVOS
+           ============================================ */
+        .decorative-shape {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            opacity: 0.1;
+        }
+
+        .shape-1 {
+            background: var(--cor-primaria);
+            top: 10%;
+            left: 5%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .shape-2 {
+            background: var(--cor-secundaria);
+            bottom: 20%;
+            right: 10%;
+            animation: float 6s ease-in-out infinite reverse;
+        }
+    </style>
+</head>
+<body>
+    <!-- ============================================
+         HERO SECTION - PRIMEIRA TELA
+         EDITE: Textos, cores, botão de compra
+         ============================================ -->
+    <section class="hero">
+        <div class="hero-container">
+            <!-- EDITE: Badge do topo -->
+            <div class="badge">🔥 LANÇAMENTO ESPECIAL</div>
+            
+            <!-- EDITE: Título principal -->
+            <h1>
+                <span class="numero">10</span>
+                Formas Reais de Ganhar<br>Dinheiro na Internet
+            </h1>
+            
+            <!-- EDITE: Subtítulo -->
+            <p>
+                Sem promessas falsas. Sem atalhos. Apenas caminhos possíveis para começar hoje mesmo.
+            </p>
+            
+            <!-- EDITE: Botão principal (coloque seu link de compra) -->
+            <a href="https://pay.cakto.com.br/okxwdqh_750052" class="cta-button">
+                🚀 QUERO COMEÇAR AGORA
+            </a>
+            
+            <!-- EDITE: Informação adicional -->
+            <p class="preco-hero">
+                ⚡ Acesso imediato • 💳 Pagamento seguro • ✅ Garantia de 7 dias
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO DE PROBLEMAS
+         EDITE: Os problemas que seu público enfrenta
+         ============================================ -->
+    <section class="problemas">
+        <div class="container">
+            <h2 class="section-title">Você Já Se Perguntou...</h2>
+            <p class="section-subtitle">
+                Se essas perguntas te incomodam, você está no lugar certo
+            </p>
+
+            <div class="problemas-grid">
+                <!-- EDITE: Cada card de problema -->
+                <div class="problema-card">
+                    <div class="icon">😰</div>
+                    <h3>Como começar sem dinheiro?</h3>
+                    <p>Você quer ganhar dinheiro online mas não tem capital inicial para investir.</p>
+                </div>
+
+                <div class="problema-card">
+                    <div class="icon">🤔</div>
+                    <h3>Qual caminho seguir?</h3>
+                    <p>Existem milhares de métodos, mas você não sabe qual é o certo para você.</p>
+                </div>
+
+                <div class="problema-card">
+                    <div class="icon">⏰</div>
+                    <h3>Falta de tempo?</h3>
+                    <p>Você trabalha, tem família, e precisa de algo que caiba na sua rotina.</p>
+                </div>
+
+                <div class="problema-card">
+                    <div class="icon">🎯</div>
+                    <h3>Medo de errar?</h3>
+                    <p>Você não quer perder tempo com métodos que não funcionam de verdade.</p>
+                </div>
+
+                <div class="problema-card">
+                    <div class="icon">📚</div>
+                    <h3>Informação demais?</h3>
+                    <p>Você se sente perdido com tanto conteúdo e não sabe o que é real.</p>
+                </div>
+
+                <div class="problema-card">
+                    <div class="icon">💪</div>
+                    <h3>Falta de experiência?</h3>
+                    <p>Você nunca trabalhou com internet e não sabe por onde começar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO DE SOLUÇÃO
+         EDITE: Benefícios do seu produto
+         ============================================ -->
+    <section class="solucao">
+        <div class="solucao-content">
+            <div>
+                <h2>A Solução Que Você Precisa</h2>
+                
+                <!-- EDITE: Lista de benefícios -->
+                <ul class="beneficios-lista">
+                    <li>10 métodos validados e testados na prática</li>
+                    <li>Passo a passo detalhado de cada estratégia</li>
+                    <li>Exemplos reais de pessoas que aplicaram</li>
+                    <li>Sem necessidade de investimento inicial</li>
+                    <li>Funciona mesmo para iniciantes completos</li>
+                    <li>Você escolhe o método que mais combina com você</li>
+                    <li>Linguagem simples e direta, sem enrolação</li>
+                    <li>Aplicável no mesmo dia que você ler</li>
+                </ul>
+            </div>
+
+            <div class="mockup-ebook">
+                <!-- EDITE: Substitua por imagem real da capa do e-book -->
+                <div style="background: white; padding: 3rem; border-radius: 20px;">
+                    <h3 style="color: var(--cor-escura); font-size: 2rem; margin-bottom: 1rem;">📘 E-BOOK</h3>
+                    <p style="color: #666; font-size: 1.2rem; font-weight: 600;">10 Formas Reais de<br>Ganhar Dinheiro<br>na Internet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTEÚDO DO E-BOOK
+         EDITE: Os 10 métodos
+         ============================================ -->
+    <section class="conteudo">
+        <div class="container">
+            <h2 class="section-title">O Que Você Vai Aprender</h2>
+            <p class="section-subtitle">
+                10 caminhos reais, cada um com seu passo a passo completo
+            </p>
+
+            <div class="metodos-grid">
+                <!-- EDITE: Cada método -->
+                <div class="metodo-item">
+                    <div class="metodo-numero">01</div>
+                    <div class="metodo-titulo">Afiliado de Produtos Digitais</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">02</div>
+                    <div class="metodo-titulo">Afiliado de Produtos Físicos</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">03</div>
+                    <div class="metodo-titulo">Criar um E-book Simples</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">04</div>
+                    <div class="metodo-titulo">Conteúdo Monetizado em Redes</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">05</div>
+                    <div class="metodo-titulo">Prestação de Serviços Online</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">06</div>
+                    <div class="metodo-titulo">Gerenciar Redes Sociais</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">07</div>
+                    <div class="metodo-titulo">Produtos Low Ticket</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">08</div>
+                    <div class="metodo-titulo">Comunidade Fechada</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">09</div>
+                    <div class="metodo-titulo">Conteúdo Anônimo</div>
+                </div>
+
+                <div class="metodo-item">
+                    <div class="metodo-numero">10</div>
+                    <div class="metodo-titulo">Marca Pessoal</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO DE PREÇO
+         EDITE: Valor e link de compra
+         ============================================ -->
+    <section class="preco-section" id="comprar">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Comece Hoje Mesmo</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">
+                Investimento único • Acesso imediato • Sem mensalidades
+            </p>
+
+            <div class="preco-box">
+                <!-- EDITE: Preços -->
+                <div class="preco-original">De R$ 37,00 por</div>
+                <div class="preco-atual">R$ 17,00</div>
+                <div class="preco-parcelas">ou 3x de R$ 5,97 no cartão</div>
+
+                <!-- EDITE: Botão de compra (coloque seu link) -->
+                <a href="https://pay.cakto.com.br/okxwdqh_750052" class="cta-button" style="display: block; margin: 2rem 0;">
+                    💳 GARANTIR MEU ACESSO AGORA
+                </a>
+
+                <div class="garantia">
+                    🔒 Garantia de 7 Dias<br>
+                    Se não gostar, devolvemos seu dinheiro
+                </div>
+            </div>
+
+            <p style="color: rgba(255,255,255,0.7); margin-top: 2rem;">
+                ✅ Acesso imediato após o pagamento<br>
+                ✅ Suporte via email<br>
+                ✅ Atualizações gratuitas
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DEPOIMENTOS
+         EDITE: Testemunhos de clientes
+         ============================================ -->
+    <section class="depoimentos">
+        <div class="container">
+            <h2 class="section-title">O Que Dizem Quem Já Comprou</h2>
+
+            <div class="depoimentos-grid">
+                <!-- EDITE: Cada depoimento -->
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">⭐⭐⭐⭐⭐</div>
+                    <p class="depoimento-texto">
+                        "Comecei com afiliados de produtos digitais e em 15 dias fiz minha primeira venda. O e-book é direto e sem enrolação!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <div class="depoimento-avatar">M</div>
+                        <div>
+                            <div class="depoimento-nome">Marina Silva</div>
+                            <div style="color: #999; font-size: 0.9rem;">São Paulo, SP</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">⭐⭐⭐⭐⭐</div>
+                    <p class="depoimento-texto">
+                        "Nunca tinha trabalhado com internet. Escolhi gerenciar redes sociais e hoje tenho 3 clientes fixos. Valeu cada centavo!"
+                    </p>
+                    <div class="depoimento-autor">
+                        <div class="depoimento-avatar">C</div>
+                        <div>
+                            <div class="depoimento-nome">Carlos Eduardo</div>
+                            <div style="color: #999; font-size: 0.9rem;">Rio de Janeiro, RJ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-estrelas">⭐⭐⭐⭐⭐</div>
+                    <p class="depoimento-texto">
+                        "Finalmente um material que não promete milagres. Os métodos são reais e funcionam se você colocar em prática."
+                    </p>
+                    <div class="depoimento-autor">
+                        <div class="depoimento-avatar">A</div>
+                        <div>
+                            <div class="depoimento-nome">Ana Paula</div>
+                            <div style="color: #999; font-size: 0.9rem;">Belo Horizonte, MG</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAQ - PERGUNTAS FREQUENTES
+         EDITE: Suas perguntas e respostas
+         ============================================ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+
+            <!-- EDITE: Cada pergunta -->
+            <div class="faq-item">
+                <div class="faq-pergunta">
+                    <span>❓ Preciso de dinheiro para começar?</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-resposta">
+                    Não! Todos os 10 métodos podem ser iniciados sem investimento inicial. Você só precisa de tempo e dedicação.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-pergunta">
+                    <span>❓ Funciona para iniciantes?</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-resposta">
+                    Sim! O e-book foi criado pensando em quem nunca trabalhou com internet. Tudo explicado do zero.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-pergunta">
+                    <span>❓ Quanto tempo leva para ver resultados?</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-resposta">
+                    Depende do método escolhido e da sua dedicação. Alguns métodos como afiliados podem gerar resultados em semanas, outros como marca pessoal levam meses.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-pergunta">
+                    <span>❓ Tem garantia?</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-resposta">
+                    Sim! 7 dias de garantia incondicional. Se não gostar, devolvemos 100% do seu dinheiro.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-pergunta">
+                    <span>❓ Como recebo o e-book?</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-resposta">
+                    Imediatamente após a confirmação do pagamento, você recebe o acesso por email em formato PDF.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA FINAL
+         EDITE: Última chamada para ação
+         ============================================ -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>Não Deixe Para Depois</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">
+                Cada dia que passa é uma oportunidade perdida.<br>
+                Escolha seu caminho e comece HOJE.
+            </p>
+
+            <!-- EDITE: Contador (opcional) -->
+            <div class="countdown">
+                ⏰ Oferta válida por tempo limitado
+            </div>
+
+            <!-- EDITE: Botão final -->
+            <a href="https://pay.cakto.com.br/okxwdqh_750052" class="cta-button">
+                💎 SIM, EU QUERO COMEÇAR AGORA
+            </a>
+
+            <p style="margin-top: 2rem; color: rgba(255,255,255,0.7);">
+                Pagamento 100% seguro • Acesso imediato • Garantia total
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         RODAPÉ
+         EDITE: Informações de contato
+         ============================================ -->
+    <footer style="background: #0a0a0a; color: white; padding: 3rem 2rem; text-align: center;">
+        <p>&copy; 2026 - Todos os direitos reservados</p>
+        <p style="margin-top: 1rem; opacity: 0.7; font-size: 0.9rem;">
+            Este produto não garante resultados. Seu sucesso depende do seu esforço e dedicação.
+        </p>
+        <p style="margin-top: 1rem;">
+            📧 Contato: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f0939f9e8491849fb083958583998495de939f9d">[email&#160;protected]</a>
+        </p>
+    </footer>
+
+    <!-- ============================================
+         JAVASCRIPT FUNCIONAL
+         Scroll suave e interatividade
+         ============================================ -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Scroll suave para âncoras
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // FAQ toggle
+        document.querySelectorAll('.faq-pergunta').forEach(item => {
+            item.addEventListener('click', function() {
+                const resposta = this.nextElementSibling;
+                const isVisible = resposta.style.display === 'block';
+                
+                // Fecha todas as respostas
+                document.querySelectorAll('.faq-resposta').forEach(r => r.style.display = 'none');
+                
+                // Abre/fecha a resposta clicada
+                resposta.style.display = isVisible ? 'none' : 'block';
+                
+                // Muda o ícone
+                this.querySelector('span:last-child').textContent = isVisible ? '+' : '-';
+            });
+        });
+
+        // Animação de entrada ao scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Aplica animação em elementos específicos
+        document.querySelectorAll('.problema-card, .metodo-item, .depoimento-card').fo
